@@ -15,33 +15,48 @@ This lab focuses on **containerization** using Docker. The goal is to understand
 ---
 
 ## Demos
+## Docker ops on Desktop (Windows)
 
 ---
 
-## 📂 Exercises  
+## Docker ops on Linux
+#### Docker installation and engine status on Linux (Arch)
+![](demos/0.jpg)
+Note: Docker service's disabled due to system (VM) startup speed.
 
-### Exercise 1: Docker Desktop on Windows  
-1. Install Docker Desktop for Windows  
-2. Use DockerHub to upload images  
-3. Explore basic features for creating containers  
+#### Pulling docker image (Nginx: Alpine)
+![](demos/1.jpg)
+Note: Image's already exists locally.
 
-**Reference:**  
-📖 [Install Docker Desktop on Windows](https://docs.docker.com/desktop/install/windows-install/)
+#### Running docker image/container (8080 port exposed)
+![](demos/2.jpg)
+Note: Docker container's running on an Arch VM, [vm-ip]:8080 on host accesses nginx's default webpage.
+
+#### Stoping docker container
+![](demos/3.jpg)
+Note: And checking all container (both states: stoped/running).
+
+#### Cleaning stoped containers
+![](demos/4.jpg)
+Note: And checking all container (both states: stoped/running).
+
+#### Listing local docker images + running an interactive bash session on that image.
+![](demos/5.jpg)
+
+#### Docker container's logs.
+![](demos/7.jpg)
+Note: Check running containers and logs using "docker logs" command.
+
+#### Inspecting container's meta-data.
+![](demos/inspect.gif)
+Note: Using "docker inspect" command.
+
+#### Stop/remove containers and images.
+![](demos/8.jpg)
 
 ---
 
-### Exercise 2: Docker on Ubuntu  
-1. Install Docker on Ubuntu using the official documentation  
-2. Check the installed Docker version  
-3. Test Docker functionality  
-
-**References:**  
-📖 [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/)  
-📖 [Install using the repository](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository)
-
----
-
-## 🛠️ Prerequisites  
+## 📄 Prerequisites  
 - A Windows system for Exercise 1  
 - An Ubuntu system (or virtual machine) for Exercise 2  
 - Internet connection to download Docker and access DockerHub  
